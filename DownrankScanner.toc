@@ -1,0 +1,7 @@
+## Interface: 20400
+## Title: Downrank Scanner
+## Notes: Scans action bars for spells that are not the highest rank and reports them.
+## Author: Copilot
+## Version: 1.0
+
+DownrankScanner.lua
